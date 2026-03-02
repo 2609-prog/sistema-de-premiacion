@@ -1,0 +1,14 @@
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\bin\Debug\net10.0\CPE03.exe
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\bin\Debug\net10.0\CPE03.deps.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\bin\Debug\net10.0\CPE03.runtimeconfig.json
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\bin\Debug\net10.0\CPE03.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\bin\Debug\net10.0\CPE03.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\CPE03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\CPE03.AssemblyInfoInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\CPE03.AssemblyInfo.cs
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\CPE03.csproj.CoreCompileInputs.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\CPE03.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\refint\CPE03.dll
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\CPE03.pdb
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\CPE03.genruntimeconfig.cache
+C:\Users\ESTEFANIA PUCO\Desktop\UEA\OneDrive - Universidad Estatal Amazónica\UNIVERSIDAD ESTATAL AMAZONICA\ESTRUCTURA DE DATOS\CPE03\obj\Debug\net10.0\ref\CPE03.dll
